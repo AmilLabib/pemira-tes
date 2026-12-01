@@ -8,6 +8,9 @@ const NAV_MENU = [
   { href: "/daftar", label: "Pendaftaran" },
   { href: "/daftar-calon", label: "Daftar Calon" },
   { href: "/pemilihan", label: "Pemilihan" },
+  { href: "/jadwal", label: "Jadwal" },
+  { href: "/debat", label: "Debat" },
+  { href: "/produk-hukum", label: "Produk Hukum" },
   { href: "/faq", label: "FAQ" },
 ];
 
@@ -65,7 +68,7 @@ const Nav: React.FC = () => {
             ))}
             <li>
               <Link
-                to="/voting"
+                to="/xK9mP2vL5nQ8wR4zB7j1"
                 className="ml-2 inline-flex items-center gap-2 rounded-2xl bg-[#ffd358] px-3 py-2 text-sm font-semibold text-[#002a45] hover:opacity-90"
                 aria-label="Login Voting"
               >
@@ -100,7 +103,7 @@ const Nav: React.FC = () => {
           ))}
           <li>
             <Link
-              to="/voting"
+              to="/xK9mP2vL5nQ8wR4zB7j1"
               className="block rounded-2xl bg-[#ffd358] px-3 py-2 text-center font-semibold text-[#002a45]"
               onClick={() => setMenuOpen(false)}
             >

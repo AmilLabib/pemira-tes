@@ -4,7 +4,7 @@ import Nav from "../../components/WebVote/Common/Nav";
 const Layout: React.FC = () => {
   const { pathname } = useLocation();
   const hideNav =
-    pathname === "/voting/sertif" || pathname.startsWith("/voting/sertif/");
+    pathname === "/xK9mP2vL5nQ8wR4zB7j1/sertif" || pathname.startsWith("/xK9mP2vL5nQ8wR4zB7j1/sertif/");
 
   return (
     <>

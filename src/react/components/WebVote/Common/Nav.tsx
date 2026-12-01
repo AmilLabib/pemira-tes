@@ -6,7 +6,7 @@ const Nav: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const isHome = location.pathname === "/";
-  const isVotePage = location.pathname === "/voting/vote";
+  const isVotePage = location.pathname === "/xK9mP2vL5nQ8wR4zB7j1/vote";
   const [voterName, setVoterName] = useState<string>("");
 
   useEffect(() => {

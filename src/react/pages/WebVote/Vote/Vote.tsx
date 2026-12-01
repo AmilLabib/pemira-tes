@@ -41,7 +41,7 @@ function Vote() {
           );
           if (me && String(me.status ?? "").toLowerCase() === "voted") {
             setBlocked("already_voted");
-            setTimeout(() => (window.location.href = "/voting/sertif"), 1500);
+            setTimeout(() => (window.location.href = "/xK9mP2vL5nQ8wR4zB7j1/sertif"), 1500);
             return;
           }
         } catch (e) {
@@ -107,7 +107,7 @@ function Vote() {
       }
 
       // redirect to certificate page
-      window.location.href = "/voting/sertif";
+      window.location.href = "/xK9mP2vL5nQ8wR4zB7j1/sertif";
     } catch (err) {
       alert("Gagal submit vote: " + String(err));
     }

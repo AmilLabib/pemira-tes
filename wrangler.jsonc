@@ -35,6 +35,8 @@
     {
       "binding": "BUCKET",
       "bucket_name": "pemira-api",
+      "preview_bucket_name": "pemira-preview",
+      "remote": true,
     },
   ],
   /**

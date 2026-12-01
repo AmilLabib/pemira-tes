@@ -31,7 +31,7 @@ function Sertif() {
 
         <div className="mt-8 flex justify-center">
           <button
-            onClick={() => (window.location.href = "/voting")}
+            onClick={() => (window.location.href = "/xK9mP2vL5nQ8wR4zB7j1")}
             className="font-poppins rounded-full bg-yellow-300 px-6 py-3 font-bold text-[#102a71] shadow hover:brightness-80"
             style={{ cursor: "pointer" }}
           >

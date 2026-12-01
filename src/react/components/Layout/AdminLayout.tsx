@@ -10,6 +10,7 @@ const AdminLayout: React.FC = () => {
   const navItems = [
     { to: "/admin", label: "Verifikasi Pemilih" },
     { to: "/admin/verifikasi", label: "Verifikasi Bakal Calon" },
+    { to: "/admin/pemilihan", label: "Pemilihan" },
   ];
 
   return (

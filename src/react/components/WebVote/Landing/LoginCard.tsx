@@ -51,7 +51,7 @@ const Card: React.FC<CardProps> = ({ onSubmit }) => {
             } catch (e) {
               // ignore
             }
-            window.location.href = "/voting/vote";
+            window.location.href = "/xK9mP2vL5nQ8wR4zB7j1/vote";
             return;
           }
         }
@@ -92,7 +92,7 @@ const Card: React.FC<CardProps> = ({ onSubmit }) => {
             } catch (e) {
               // ignore
             }
-            window.location.href = "/voting/vote";
+            window.location.href = "/xK9mP2vL5nQ8wR4zB7j1/vote";
             return;
           }
         }
