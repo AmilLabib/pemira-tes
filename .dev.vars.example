@@ -1,0 +1,3 @@
+# Salin jadi .dev.vars buat jalan lokal
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=ganti-password-lokal

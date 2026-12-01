@@ -35,10 +35,17 @@ Source-nya tidak ada di mana pun, perlu dibikin ulang:
 6. Session admin ditandatangani pakai `ADMIN_PASSWORD`; kalau kosong, cookie bisa dipalsukan.
 7. Halaman Vote (frontend dari Okt) masih simpan suara di sisi client, belum POST ke `/api/vote/submit`.
 
-## Jalankan
+## Jalankan lokal (tanpa login Cloudflare)
 
 ```bash
 npm install
-npx wrangler login     # binding D1/R2 di wrangler.jsonc pakai remote
-npm run dev
+cp .dev.vars.example .dev.vars   # kalau belum ada
+npm run db:local                 # bikin tabel + 1 pemilih contoh di database lokal
+npm run dev                      # buka http://localhost:5173
 ```
+
+- Admin: http://localhost:5173/admin/login → `admin` / `ganti-password-lokal` (atur di `.dev.vars`)
+- Voting: http://localhost:5173/xK9mP2vL5nQ8wR4zB7j1 → NIM `1234567890`, token `TEST123`
+
+D1/R2 sekarang jalan lokal saat dev (opsi `"remote": true` dihapus). `npm run deploy` tetap ke Cloudflare asli,
+butuh `npx wrangler login` dan password admin produksi di-set lewat `npx wrangler secret put ADMIN_PASSWORD`.

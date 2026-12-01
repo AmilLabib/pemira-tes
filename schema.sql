@@ -1,3 +1,5 @@
+-- Skema lengkap sesuai backend versi Des 2025.
+-- Lokal (tanpa login Cloudflare): npm run db:local
 DROP TABLE IF EXISTS bakal_calon;
 CREATE TABLE bakal_calon (
     posisi TEXT NOT NULL,
@@ -22,9 +24,8 @@ CREATE TABLE bakal_calon (
     foto TEXT NOT NULL,
     is_verified INTEGER DEFAULT 0 NOT NULL,
     ticket_number INTEGER
-)
+);
 
--- voters (voterlist) table to back Admin VerifyPemilih UI
 DROP TABLE IF EXISTS voters;
 CREATE TABLE voters (
     external_id TEXT,
@@ -40,5 +41,12 @@ CREATE TABLE voters (
     status TEXT,
     has_voted INTEGER DEFAULT 0 NOT NULL,
     voted_at TEXT,
-    extra TEXT
+    presmawapresma_voted TEXT,
+    dpm_voted TEXT,
+    extra TEXT,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    updated_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
+
+CREATE INDEX IF NOT EXISTS idx_voters_nim ON voters(nim);
+CREATE INDEX IF NOT EXISTS idx_voters_status ON voters(status);

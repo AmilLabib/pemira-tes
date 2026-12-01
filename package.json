@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "npm run build && vite preview",
     "deploy": "npm run build && wrangler deploy",
-    "cf-typegen": "wrangler types"
+    "cf-typegen": "wrangler types",
+    "db:local": "wrangler d1 execute pemira_api --local --file=schema.sql && wrangler d1 execute pemira_api --local --file=seed.local.sql"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.13",
